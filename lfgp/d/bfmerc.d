@@ -18,7 +18,7 @@ CHAIN bfmerc bfs.justiceneversleeps
 ~随你便。愿你寻得正义……或是报应，看你自己的造化了。~ [bfmer4] EXIT 
 
 CHAIN bfmerc bfs.mercyhistorylesson
-~不。我便是秉持公正与悲悯的白鸠，霍尔的末日使者。你可以称我为默西。~ [bfmer1]
+~不。我正是至公至仁的白鸽，霍尔的末日使者。你可以称我为仁慈。~ [bfmer1]
 == BFMERC ~即便在天界国度，不公也在滋生蔓延。我行走于复仇之道，在霍尔认为必要之处降下制裁。~
 END
 ++ ~说说这个赏金任务吧。目标是谁？他们犯下了什么罪行？~ EXTERN bfmerc bfs.fallenfromgrace
@@ -45,7 +45,7 @@ CHAIN IF ~Global("bfsmercyspokento","LOCALS",1) !GlobalGT("bfmercycelestial","GL
 CHAIN IF ~Global("bfsmercyspokento","LOCALS",1) OR(2) GlobalGT("bfmercycelestial","GLOBAL",0) GlobalGT("bfmercyfiends","GLOBAL",0)~ THEN bfmerc bfs.mercymainhub
 ~你回来了。有什么要汇报的吗？~
 END
-+ ~PartyHasItem("bfpepr")~ + ~我已经解决了那些堕落的天界生物。他们再也不会骚扰卢尼亚的祈并者了。~ EXTERN bfmerc bfs.quest2completion
++ ~PartyHasItem("bfpepr")~ + ~我已经解决了那些堕落的天界生物。他们再也不会骚扰路尼亚的祈并者了。~ EXTERN bfmerc bfs.quest2completion
 ++ ~目前没什么事。~ EXIT
 
 CHAIN bfmerc bfs.quest2completion
